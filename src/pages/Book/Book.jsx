@@ -30,7 +30,8 @@ const Book = ({ book }) => {
           <p className="font-bold text-xl">{rating} <FaRegStarHalfStroke /></p>
         </div>
       </div>
-    </div></Link>
+    </div>
+    </Link>
   );
 };
 
